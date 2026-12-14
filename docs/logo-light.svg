@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 476 170" width="476" height="170" role="img" aria-label="oracle-reach">
+  <title>oracle-reach</title>
+  <g transform="translate(6.0 6.0) scale(0.92)"><rect x="18" y="24" width="96" height="128" rx="10" fill="none" stroke="#1f2328" stroke-width="8"/>
+  <rect x="30" y="52" width="14" height="4" fill="#6d28d9"/><rect x="35" y="47" width="4" height="14" fill="#6d28d9"/><rect x="54" y="50" width="46" height="9" rx="4" fill="#6d28d9"/>
+  <rect x="30" y="91" width="14" height="4" fill="#1f2328"/><rect x="54" y="88" width="46" height="9" rx="4" fill="#1f2328"/>
+  <rect x="54" y="122" width="30" height="9" rx="4" fill="#1f2328" opacity=".45"/>
+  <circle cx="122" cy="124" r="30" fill="#ffffff" stroke="#6d28d9" stroke-width="7"/><circle cx="122" cy="124" r="13" fill="#6d28d9"/></g>
+  <text x="182.0" y="100.0" font-family="Consolas, 'SF Mono', Menlo, 'DejaVu Sans Mono', monospace" font-size="40" font-weight="700" fill="#1f2328" textLength="263.9" lengthAdjust="spacingAndGlyphs">oracle-reach</text>
+  <rect x="184" y="116" width="263.9" height="8" rx="4" fill="#6d28d9"/>
+</svg>

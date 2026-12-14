@@ -1,6 +1,23 @@
-# oracle-reach
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
+    <img alt="oracle-reach" src="docs/logo-light.svg" width="520">
+  </picture>
+</p>
 
-**How much of a reference patch do a benchmark's validation tests actually constrain?**
+<p align="center"><b>How much of a reference patch do a benchmark's validation tests actually constrain?</b></p>
+
+<p align="center">
+  <img alt="corpus: Gemma 4 SWE" src="https://img.shields.io/badge/corpus-Gemma%204%20SWE-6d28d9?style=for-the-badge&labelColor=1f2328">
+  <a href="tests"><img alt="tests: 38 passing" src="https://img.shields.io/badge/tests-38%20passing-1f6f4a?style=for-the-badge&labelColor=1f2328"></a>
+  <a href="LICENSE"><img alt="license: Apache-2.0" src="https://img.shields.io/badge/license-Apache--2.0-3a4048?style=for-the-badge&labelColor=1f2328"></a>
+</p>
+
+<p align="center">
+  <a href="#contents">Contents</a> •
+  <a href="#reproducing-the-papers-figures-no-download-needed">Reproduce the figures</a> •
+  <a href="#re-running-the-measurement">Re-run</a>
+</p>
 
 This repository is the tool and the per-task results behind the paper
 *How much of a patch does the oracle actually constrain?*, submitted to the
